@@ -1,0 +1,10 @@
+# Build folder
+/build/
+
+# Compiled binaries
+/StatePattern
+
+# Editor files
+.vscode/
+*.swp
+*~
